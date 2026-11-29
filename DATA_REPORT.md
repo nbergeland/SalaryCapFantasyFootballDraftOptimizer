@@ -1,8 +1,8 @@
 # Data build report
 
-- Built: 2026-11-28T17:34:15+00:00
+- Built: 2026-11-29T17:53:25+00:00
 - Season: 2026
-- Players in bundle: **667**
+- Players in bundle: **668**
 - News lines: 25
 
 ## Source status
@@ -14,27 +14,27 @@
 | ffc_adp | ok |
 | espn_kona | ok |
 | espn_byes | ok |
-| boone | ok (278 ranks, 0 values, 100d old - STALE, re-run the boone-refresh workflow) |
+| boone | ok (278 ranks, 0 values, 101d old - STALE, re-run the boone-refresh workflow) |
 | fantasypros | skipped (no key) |
 
 ## Counts
 
 - Sleeper players DB entries: 4392
 - Sleeper projection rows: 3307
-- Dropped (no stats, no ADP): 2230
+- Dropped (no stats, no ADP): 2229
 - ESPN matched / added: 650 / 1
 - FFC matched / added: 193 / 0
 - Backfilled from the Sleeper players DB: 40 (0 team corrections)
-- Players marked OUT: 110
+- Players marked OUT: 117
 - Carrying a superflex (2QB) ADP: 347 (of which QB: 46)
 - FantasyPros headlines parsed: 0
-- Pool before cutoff: 997 → kept 667
+- Pool before cutoff: 998 → kept 668
 
 ### Position breakdown
 
 - QB: 63
 - RB: 162
-- WR: 234
+- WR: 235
 - TE: 106
 - K: 70
 - DST: 32
@@ -42,16 +42,16 @@
 ## Auction values
 
 - Replacement points: {'DST': 91.9, 'QB': 291.5, 'WR': 169.9, 'RB': 164.7, 'TE': 156.0, 'K': 116.6}
-- $/VORP scale: 0.4166 (calibration factor 0.9517)
+- $/VORP scale: 0.4165 (calibration factor 0.9514)
 - ESPN-priced players: 98
 - Sleeper-priced players: 0 (auction keys seen in the feed: none)
 - Mean abs error of the VORP model vs ESPN prices: 6.31
 
-## Marked OUT (excluded from recommendations) (110)
+## Marked OUT (excluded from recommendations) (117)
 
-- A.J. Brown (NE WR): sleeper injury_status=Out, espn injuryStatus=OUT
+- A.J. Brown (NE WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
+- Adam Randall (BAL RB): sleeper injury_status=Out, espn injuryStatus=OUT
 - Alec Pierce (IND WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Andrei Iosivas (CIN WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Arian Smith (NYJ WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Ben Skowronek (PIT WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Ben VanSumeren (KC RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
@@ -62,7 +62,9 @@
 - Brian Robinson Jr. (ATL RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - British Brooks (HOU RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Brock Purdy (SF QB): sleeper injury_status=Out, espn injuryStatus=OUT
+- CJ Donaldson (NO RB): sleeper injury_status=Out
 - Carson Beck (ARI QB): sleeper injury_status=Out, espn injuryStatus=OUT
+- Carson Wentz (MIN QB): sleeper injury_status=Out, espn injuryStatus=OUT
 - Case Keenum (CHI QB): sleeper injury_status=Out, espn injuryStatus=OUT
 - Christian Kirk (SF WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Christian Watson (GB WR): sleeper injury_status=Out
@@ -71,7 +73,7 @@
 - Dalevon Campbell (LAC WR): espn injuryStatus=INJURY_RESERVE
 - Dallas Goedert (PHI TE): sleeper injury_status=Out
 - Davante Adams (LAR WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Davis Allen (LAR TE): sleeper injury_status=Out, espn injuryStatus=OUT
+- Davis Allen (LAR TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - De'Von Achane (MIA RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - De'Zhaun Stribling (SF WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Dean Connors (LAR RB): sleeper injury_status=IR
@@ -82,14 +84,12 @@
 - Durham Smythe (BAL TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Dyami Brown (WAS WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Elijah Arroyo (SEA TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
+- Elijah Sarratt (BAL WR): sleeper injury_status=Out, espn injuryStatus=OUT
 - Gardner Minshew II (ARI QB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - George Holani (SEA RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Grant Calcaterra (PHI TE): sleeper injury_status=Out, espn injuryStatus=OUT
 - Isiah Pacheco (DET RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- J.K. Dobbins (DEN RB): sleeper injury_status=Sus, espn injuryStatus=SUSPENSION
-- Jacardia Wright (SEA RB): sleeper injury_status=Out
-- Jahan Dotson (ATL WR): sleeper injury_status=Out, espn injuryStatus=OUT
-- …and 70 more
+- …and 77 more
 
 ## Teamless season-enders dropped (retired-player DB residue) (4)
 
@@ -103,35 +103,35 @@
 - 49ers D/ST: avg opponent offense rank 26.5 (vs LAR, MIA, ARI, DEN) — season proj 81
 - Seahawks D/ST: avg opponent offense rank 24.0 (vs NE, ARI, WAS, LAC) — season proj 110
 - Chiefs D/ST: avg opponent offense rank 23.0 (vs DEN, IND, MIA, LV) — season proj 91
-- Giants D/ST: avg opponent offense rank 22.5 (vs DAL, LAR, TEN, ARI) — season proj 93
-- Titans D/ST: avg opponent offense rank 22.0 (vs NYJ, PHI, NYG, BAL) — season proj 71
+- Titans D/ST: avg opponent offense rank 22.2 (vs NYJ, PHI, NYG, BAL) — season proj 71
+- Giants D/ST: avg opponent offense rank 22.2 (vs DAL, LAR, TEN, ARI) — season proj 93
 - Eagles D/ST: avg opponent offense rank 20.8 (vs WAS, TEN, CHI, LAR) — season proj 98
 - Raiders D/ST: avg opponent offense rank 20.0 (vs MIA, LAC, NO, KC) — season proj 62
-- Ravens D/ST: avg opponent offense rank 20.0 (vs IND, NO, DAL, TEN) — season proj 106
-- Falcons D/ST: avg opponent offense rank 20.0 (vs PIT, CAR, GB, NO) — season proj 78
-- Rams D/ST: avg opponent offense rank 18.8 (vs SF, NYG, DEN, PHI) — season proj 99
-- Jaguars D/ST: avg opponent offense rank 18.5 (vs CLE, DEN, NE, CIN) — season proj 90
-- Vikings D/ST: avg opponent offense rank 18.2 (vs GB, CHI, TB, MIA) — season proj 104
-- Commanders D/ST: avg opponent offense rank 18.0 (vs PHI, DAL, SEA, IND) — season proj 71
-- Steelers D/ST: avg opponent offense rank 17.0 (vs ATL, NE, CIN, CLE) — season proj 106
+- Jaguars D/ST: avg opponent offense rank 20.0 (vs CLE, DEN, NE, CIN) — season proj 90
+- Ravens D/ST: avg opponent offense rank 19.8 (vs IND, NO, DAL, TEN) — season proj 106
+- Falcons D/ST: avg opponent offense rank 19.8 (vs PIT, CAR, GB, NO) — season proj 78
+- Rams D/ST: avg opponent offense rank 19.0 (vs SF, NYG, DEN, PHI) — season proj 99
+- Steelers D/ST: avg opponent offense rank 18.5 (vs ATL, NE, CIN, CLE) — season proj 106
+- Commanders D/ST: avg opponent offense rank 17.8 (vs PHI, DAL, SEA, IND) — season proj 71
+- Vikings D/ST: avg opponent offense rank 17.8 (vs GB, CHI, TB, MIA) — season proj 104
 - Cowboys D/ST: avg opponent offense rank 16.5 (vs NYG, WAS, BAL, HOU) — season proj 76
-- Jets D/ST: avg opponent offense rank 16.0 (vs TEN, GB, DET, CHI) — season proj 78
-- Chargers D/ST: avg opponent offense rank 16.0 (vs ARI, LV, BUF, SEA) — season proj 81
-- Bears D/ST: avg opponent offense rank 16.0 (vs CAR, MIN, PHI, NYJ) — season proj 87
-- Cardinals D/ST: avg opponent offense rank 16.0 (vs LAC, SEA, SF, NYG) — season proj 79
-- Buccaneers D/ST: avg opponent offense rank 14.8 (vs CIN, CLE, MIN, GB) — season proj 91
-- Broncos D/ST: avg opponent offense rank 14.2 (vs KC, JAX, LAR, SF) — season proj 110
-- Lions D/ST: avg opponent offense rank 14.0 (vs NO, BUF, NYJ, CAR) — season proj 104
-- Bills D/ST: avg opponent offense rank 14.0 (vs HOU, DET, LAC, NE) — season proj 90
-- Colts D/ST: avg opponent offense rank 13.2 (vs BAL, KC, HOU, WAS) — season proj 95
+- Cardinals D/ST: avg opponent offense rank 16.2 (vs LAC, SEA, SF, NYG) — season proj 79
+- Buccaneers D/ST: avg opponent offense rank 15.8 (vs CIN, CLE, MIN, GB) — season proj 91
+- Jets D/ST: avg opponent offense rank 15.8 (vs TEN, GB, DET, CHI) — season proj 78
+- Chargers D/ST: avg opponent offense rank 15.8 (vs ARI, LV, BUF, SEA) — season proj 81
+- Bears D/ST: avg opponent offense rank 15.8 (vs CAR, MIN, PHI, NYJ) — season proj 87
+- Broncos D/ST: avg opponent offense rank 14.0 (vs KC, JAX, LAR, SF) — season proj 110
+- Lions D/ST: avg opponent offense rank 13.8 (vs NO, BUF, NYJ, CAR) — season proj 104
+- Bills D/ST: avg opponent offense rank 13.8 (vs HOU, DET, LAC, NE) — season proj 90
+- Colts D/ST: avg opponent offense rank 13.0 (vs BAL, KC, HOU, WAS) — season proj 95
 - Panthers D/ST: avg opponent offense rank 12.8 (vs CHI, ATL, CLE, DET) — season proj 69
 - Saints D/ST: avg opponent offense rank 11.8 (vs DET, BAL, LV, ATL) — season proj 71
-- Browns D/ST: avg opponent offense rank 11.8 (vs JAX, TB, CAR, PIT) — season proj 72
-- Patriots D/ST: avg opponent offense rank 11.2 (vs SEA, PIT, JAX, BUF) — season proj 96
-- Dolphins D/ST: avg opponent offense rank 11.0 (vs LV, SF, KC, MIN) — season proj 69
-- Bengals D/ST: avg opponent offense rank 10.2 (vs TB, HOU, PIT, JAX) — season proj 72
-- Texans D/ST: avg opponent offense rank 9.8 (vs BUF, CIN, IND, DAL) — season proj 114
-- Packers D/ST: avg opponent offense rank 9.5 (vs MIN, NYJ, ATL, TB) — season proj 92
+- Browns D/ST: avg opponent offense rank 11.2 (vs JAX, TB, CAR, PIT) — season proj 72
+- Patriots D/ST: avg opponent offense rank 10.8 (vs SEA, PIT, JAX, BUF) — season proj 96
+- Dolphins D/ST: avg opponent offense rank 10.8 (vs LV, SF, KC, MIN) — season proj 69
+- Texans D/ST: avg opponent offense rank 10.8 (vs BUF, CIN, IND, DAL) — season proj 114
+- Bengals D/ST: avg opponent offense rank 9.5 (vs TB, HOU, PIT, JAX) — season proj 72
+- Packers D/ST: avg opponent offense rank 9.0 (vs MIN, NYJ, ATL, TB) — season proj 92
 
 
 - Boone matched: 259 ranks, 0 salary-cap values
@@ -157,24 +157,25 @@
 - T. Etienne (rank 279)
 - T. Ferguson (rank 171)
 
-## Injury disagreements (Sleeper vs ESPN) (10)
+## Injury disagreements (Sleeper vs ESPN) (11)
 
 - Christian Watson (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Colston Loveland (TE): sleeper=Out/Active espn=DOUBTFUL
 - Dalevon Campbell (WR): sleeper=Questionable/Inactive espn=INJURY_RESERVE
 - Dallas Goedert (TE): sleeper=Out/Active espn=QUESTIONABLE
 - Isaac Guerendo (RB): sleeper=PUP/Active espn=OUT
+- J.K. Dobbins (RB): sleeper=Sus/Active espn=ACTIVE
 - Jalen Royals (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Joe Royer (TE): sleeper=PUP/Active espn=OUT
 - Stone Smartt (TE): sleeper=Out/Active espn=ACTIVE
 - Tip Reiman (TE): sleeper=PUP/Active espn=OUT
 - Tyler Higbee (TE): sleeper=Out/Active espn=QUESTIONABLE
 
-## Team disagreements (1)
+## Team disagreements (0)
 
-- Jack Stoll (TE): sleeper=LAR espn=SF ffc=—
+_none_
 
-## Projection splits (190)
+## Projection splits (191)
 
 - Steelers D/ST (DST): sleeper=88.0 espn=132.7
 - Jets D/ST (DST): sleeper=64.0 espn=99.8
@@ -216,7 +217,7 @@
 - Darnell Mooney (WR): sleeper=73.4 espn=160.8
 - Jauan Jennings (WR): sleeper=105.7 espn=192.7
 - Rico Dowdle (RB): sleeper=161.1 espn=84.0
-- …and 150 more
+- …and 151 more
 
 ## ESPN rows not matched and not added (349)
 
