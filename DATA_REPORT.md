@@ -1,6 +1,6 @@
 # Data build report
 
-- Built: 2026-12-15T06:41:01+00:00
+- Built: 2026-12-16T04:20:10+00:00
 - Season: 2026
 - Players in bundle: **667**
 - News lines: 25
@@ -14,12 +14,12 @@
 | ffc_adp | ok |
 | espn_kona | ok |
 | espn_byes | ok |
-| boone | ok (278 ranks, 0 values, 117d old - STALE, re-run the boone-refresh workflow) |
+| boone | ok (278 ranks, 0 values, 118d old - STALE, re-run the boone-refresh workflow) |
 | fantasypros | skipped (no key) |
 
 ## Counts
 
-- Sleeper players DB entries: 4392
+- Sleeper players DB entries: 4393
 - Sleeper projection rows: 3306
 - Dropped (no stats, no ADP): 2228
 - ESPN matched / added: 650 / 1
@@ -52,7 +52,7 @@
 - A.J. Brown (NE WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Adam Randall (BAL RB): sleeper injury_status=Out
 - Alec Pierce (IND WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Antonio Williams (WAS WR): sleeper injury_status=Out, espn injuryStatus=OUT
+- Antonio Williams (WAS WR): sleeper injury_status=Out
 - Arian Smith (NYJ WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Barion Brown (NO WR): sleeper injury_status=Out, espn injuryStatus=OUT
 - Ben Skowronek (PIT WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
@@ -66,25 +66,25 @@
 - British Brooks (HOU RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Bryce Lance (NO WR): sleeper injury_status=Out
 - CJ Donaldson (NO RB): sleeper injury_status=IR
-- Carson Beck (ARI QB): sleeper injury_status=Out, espn injuryStatus=OUT
+- Carson Beck (ARI QB): sleeper injury_status=Out
 - Carson Wentz (MIN QB): sleeper injury_status=Out
 - Case Keenum (CHI QB): sleeper injury_status=Out
 - Chimere Dike (TEN WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Chris Godwin Jr. (TB WR): sleeper injury_status=Out, espn injuryStatus=OUT
-- Chris Rodriguez Jr. (JAX RB): sleeper injury_status=Out, espn injuryStatus=OUT
+- Chris Godwin Jr. (TB WR): sleeper injury_status=Out
+- Chris Rodriguez Jr. (JAX RB): sleeper injury_status=Out
 - Christian Kirk (SF WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Cole Kmet (CHI TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Colston Loveland (CHI TE): sleeper injury_status=Out, espn injuryStatus=OUT
-- D'Andre Swift (CHI RB): sleeper injury_status=Out, espn injuryStatus=OUT
+- D'Andre Swift (CHI RB): sleeper injury_status=Out
 - Dalevon Campbell (LAC WR): espn injuryStatus=INJURY_RESERVE
-- Dallas Goedert (PHI TE): sleeper injury_status=Out, espn injuryStatus=OUT
-- Darren Waller (CAR TE): sleeper injury_status=Out, espn injuryStatus=OUT
+- Dallas Goedert (PHI TE): sleeper injury_status=Out
+- Darren Waller (CAR TE): sleeper injury_status=Out
 - Davante Adams (LAR WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - David Montgomery (HOU RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Davis Allen (LAR TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - De'Von Achane (MIA RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - De'Zhaun Stribling (SF WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- DeAndre Carter (DET WR): sleeper injury_status=Out, espn injuryStatus=OUT
+- DeAndre Carter (DET WR): sleeper injury_status=Out
 - Dean Connors (LAR RB): sleeper injury_status=IR
 - Demond Claiborne (MIN RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Denzel Boston (CLE WR): sleeper injury_status=Out
@@ -158,43 +158,55 @@
 - T. Etienne (rank 279)
 - T. Ferguson (rank 171)
 
-## Injury disagreements (Sleeper vs ESPN) (29)
+## Injury disagreements (Sleeper vs ESPN) (51)
 
 - Adam Randall (RB): sleeper=Out/Active espn=ACTIVE
+- Antonio Williams (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Brandin Cooks (WR): sleeper=Out/Active espn=ACTIVE
 - Brevin Jordan (TE): sleeper=Out/Active espn=ACTIVE
 - Bryce Lance (WR): sleeper=Out/Active espn=ACTIVE
+- Carson Beck (QB): sleeper=Out/Active espn=QUESTIONABLE
 - Carson Wentz (QB): sleeper=Out/Active espn=ACTIVE
 - Case Keenum (QB): sleeper=Out/Active espn=ACTIVE
+- Chris Godwin Jr. (WR): sleeper=Out/Active espn=QUESTIONABLE
+- Chris Rodriguez Jr. (RB): sleeper=Out/Active espn=ACTIVE
+- D'Andre Swift (RB): sleeper=Out/Active espn=ACTIVE
 - Dalevon Campbell (WR): sleeper=—/Inactive espn=INJURY_RESERVE
+- Dallas Goedert (TE): sleeper=Out/Active espn=QUESTIONABLE
+- Darren Waller (TE): sleeper=Out/Active espn=QUESTIONABLE
+- DeAndre Carter (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Denzel Boston (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Dont'e Thornton Jr. (WR): sleeper=Out/Active espn=ACTIVE
+- Drew Allar (QB): sleeper=Out/Active espn=ACTIVE
 - Harrison Butker (K): sleeper=Out/Active espn=ACTIVE
 - Isaac Guerendo (RB): sleeper=PUP/Active espn=OUT
 - Isaiah Bond (WR): sleeper=Out/Active espn=ACTIVE
 - Jacob Cowing (WR): sleeper=Out/Active espn=ACTIVE
+- Jahmyr Gibbs (RB): sleeper=Out/Active espn=QUESTIONABLE
+- Jake Ferguson (TE): sleeper=Out/Active espn=QUESTIONABLE
 - Jaleel McLaughlin (RB): sleeper=Out/Active espn=ACTIVE
 - Jelani Woods (TE): sleeper=Out/Active espn=ACTIVE
 - Joe Royer (TE): sleeper=PUP/Active espn=OUT
+- KaVontae Turpin (WR): sleeper=Out/Active espn=QUESTIONABLE
+- Kaden Wetjen (WR): sleeper=Out/Active espn=ACTIVE
+- Kayshon Boutte (WR): sleeper=Out/Active espn=QUESTIONABLE
+- Kimani Vidal (RB): sleeper=Out/Active espn=DOUBTFUL
 - Kyle Williams (WR): sleeper=Out/Active espn=ACTIVE
 - LaJohntay Wester (WR): sleeper=Out/Active espn=ACTIVE
 - Malik Benson (WR): sleeper=Out/Active espn=ACTIVE
 - MarShawn Lloyd (RB): sleeper=Out/Active espn=ACTIVE
 - Nick Mullens (QB): sleeper=Out/Active espn=ACTIVE
-- Sione Vaki (RB): sleeper=Out/Active espn=QUESTIONABLE
-- Skyler Bell (WR): sleeper=Out/Active espn=ACTIVE
-- Stone Smartt (TE): sleeper=Out/Active espn=ACTIVE
-- Taylen Green (QB): sleeper=Out/Active espn=ACTIVE
-- Theo Johnson (TE): sleeper=Out/Active espn=ACTIVE
-- Tim Patrick (WR): sleeper=Out/Active espn=ACTIVE
-- Tip Reiman (TE): sleeper=PUP/Active espn=OUT
-- Ty Simpson (QB): sleeper=Out/Active espn=ACTIVE
+- Ollie Gordon II (RB): sleeper=Out/Active espn=DOUBTFUL
+- Parker Washington (WR): sleeper=Out/Active espn=QUESTIONABLE
+- Quinshon Judkins (RB): sleeper=Out/Active espn=QUESTIONABLE
+- Rashod Bateman (WR): sleeper=Out/Active espn=QUESTIONABLE
+- …and 11 more
 
 ## Team disagreements (1)
 
 - Dameon Pierce (RB): sleeper=CHI espn=PHI ffc=—
 
-## Projection splits (199)
+## Projection splits (198)
 
 - Steelers D/ST (DST): sleeper=88.0 espn=132.7
 - Jets D/ST (DST): sleeper=64.0 espn=99.8
@@ -236,7 +248,7 @@
 - Darnell Mooney (WR): sleeper=73.4 espn=160.8
 - Jauan Jennings (WR): sleeper=105.7 espn=192.7
 - Rico Dowdle (RB): sleeper=161.1 espn=84.0
-- …and 159 more
+- …and 158 more
 
 ## ESPN rows not matched and not added (349)
 
