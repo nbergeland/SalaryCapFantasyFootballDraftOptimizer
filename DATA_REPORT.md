@@ -1,6 +1,6 @@
 # Data build report
 
-- Built: 2026-12-24T16:31:05+00:00
+- Built: 2026-12-25T16:36:40+00:00
 - Season: 2026
 - Players in bundle: **667**
 - News lines: 25
@@ -14,7 +14,7 @@
 | ffc_adp | ok |
 | espn_kona | ok |
 | espn_byes | ok |
-| boone | ok (278 ranks, 0 values, 126d old - STALE, re-run the boone-refresh workflow) |
+| boone | ok (278 ranks, 0 values, 127d old - STALE, re-run the boone-refresh workflow) |
 | fantasypros | skipped (no key) |
 
 ## Counts
@@ -25,7 +25,7 @@
 - ESPN matched / added: 650 / 1
 - FFC matched / added: 193 / 0
 - Backfilled from the Sleeper players DB: 40 (0 team corrections)
-- Players marked OUT: 94
+- Players marked OUT: 99
 - Carrying a superflex (2QB) ADP: 346 (of which QB: 46)
 - FantasyPros headlines parsed: 0
 - Pool before cutoff: 997 → kept 667
@@ -47,7 +47,7 @@
 - Sleeper-priced players: 0 (auction keys seen in the feed: none)
 - Mean abs error of the VORP model vs ESPN prices: 6.45
 
-## Marked OUT (excluded from recommendations) (94)
+## Marked OUT (excluded from recommendations) (99)
 
 - A.J. Brown (NE WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Alec Pierce (IND WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
@@ -60,6 +60,7 @@
 - Brenen Thompson (LAC WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - British Brooks (HOU RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - CJ Donaldson (NO RB): sleeper injury_status=IR
+- Case Keenum (CHI QB): espn injuryStatus=OUT
 - Chimere Dike (TEN WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Christian Kirk (SF WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Cole Kmet (CHI TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
@@ -83,13 +84,12 @@
 - Feleipe Franks (CAR TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Gardner Minshew II (ARI QB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - George Holani (SEA RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
+- Grant Calcaterra (PHI TE): sleeper injury_status=Out, espn injuryStatus=OUT
 - Jacardia Wright (SEA RB): sleeper injury_status=Out
 - Jadarian Price (SEA RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Jake Bobo (SEA WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Jake Ferguson (DAL TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Jake Tonges (SF TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Jalen Brooks (ARI WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- …and 54 more
+- …and 59 more
 
 ## Teamless season-enders dropped (retired-player DB residue) (5)
 
@@ -102,20 +102,20 @@
 ## D/ST opening-month schedule (softest slate first) (32)
 
 - 49ers D/ST: avg opponent offense rank 25.5 (vs LAR, MIA, ARI, DEN) — season proj 81
-- Chiefs D/ST: avg opponent offense rank 23.5 (vs DEN, IND, MIA, LV) — season proj 91
+- Chiefs D/ST: avg opponent offense rank 23.8 (vs DEN, IND, MIA, LV) — season proj 91
 - Titans D/ST: avg opponent offense rank 22.8 (vs NYJ, PHI, NYG, BAL) — season proj 71
-- Giants D/ST: avg opponent offense rank 22.8 (vs DAL, LAR, TEN, ARI) — season proj 93
-- Seahawks D/ST: avg opponent offense rank 21.8 (vs NE, ARI, WAS, LAC) — season proj 110
+- Giants D/ST: avg opponent offense rank 22.5 (vs DAL, LAR, TEN, ARI) — season proj 93
 - Ravens D/ST: avg opponent offense rank 21.8 (vs IND, NO, DAL, TEN) — season proj 106
+- Seahawks D/ST: avg opponent offense rank 21.5 (vs NE, ARI, WAS, LAC) — season proj 110
 - Commanders D/ST: avg opponent offense rank 20.5 (vs PHI, DAL, SEA, IND) — season proj 71
 - Eagles D/ST: avg opponent offense rank 19.5 (vs WAS, TEN, CHI, LAR) — season proj 98
 - Falcons D/ST: avg opponent offense rank 19.5 (vs PIT, CAR, GB, NO) — season proj 78
 - Cowboys D/ST: avg opponent offense rank 19.0 (vs NYG, WAS, BAL, HOU) — season proj 76
-- Chargers D/ST: avg opponent offense rank 18.0 (vs ARI, LV, BUF, SEA) — season proj 81
 - Jaguars D/ST: avg opponent offense rank 18.0 (vs CLE, DEN, NE, CIN) — season proj 90
 - Steelers D/ST: avg opponent offense rank 17.8 (vs ATL, NE, CIN, CLE) — season proj 106
-- Vikings D/ST: avg opponent offense rank 17.5 (vs GB, CHI, TB, MIA) — season proj 104
-- Raiders D/ST: avg opponent offense rank 17.2 (vs MIA, LAC, NO, KC) — season proj 62
+- Vikings D/ST: avg opponent offense rank 17.8 (vs GB, CHI, TB, MIA) — season proj 104
+- Chargers D/ST: avg opponent offense rank 17.8 (vs ARI, LV, BUF, SEA) — season proj 81
+- Raiders D/ST: avg opponent offense rank 17.5 (vs MIA, LAC, NO, KC) — season proj 62
 - Bears D/ST: avg opponent offense rank 17.0 (vs CAR, MIN, PHI, NYJ) — season proj 87
 - Rams D/ST: avg opponent offense rank 16.0 (vs SF, NYG, DEN, PHI) — season proj 99
 - Lions D/ST: avg opponent offense rank 15.2 (vs NO, BUF, NYJ, CAR) — season proj 104
@@ -158,11 +158,13 @@
 - T. Etienne (rank 279)
 - T. Ferguson (rank 171)
 
-## Injury disagreements (Sleeper vs ESPN) (7)
+## Injury disagreements (Sleeper vs ESPN) (9)
 
+- Case Keenum (QB): sleeper=—/Active espn=OUT
 - Dalevon Campbell (WR): sleeper=—/Inactive espn=INJURY_RESERVE
 - Isaac Guerendo (RB): sleeper=PUP/Inactive espn=OUT
 - Joe Royer (TE): sleeper=PUP/Active espn=OUT
+- Kaleb Johnson (RB): sleeper=—/Active espn=OUT
 - LaJohntay Wester (WR): sleeper=Out/Active espn=ACTIVE
 - Rashod Bateman (WR): sleeper=NA/Active espn=OUT
 - Stone Smartt (TE): sleeper=Out/Active espn=ACTIVE
