@@ -1,6 +1,6 @@
 # Data build report
 
-- Built: 2026-12-28T20:02:39+00:00
+- Built: 2026-12-29T17:17:04+00:00
 - Season: 2026
 - Players in bundle: **667**
 - News lines: 25
@@ -14,7 +14,7 @@
 | ffc_adp | ok |
 | espn_kona | ok |
 | espn_byes | ok |
-| boone | ok (278 ranks, 0 values, 130d old - STALE, re-run the boone-refresh workflow) |
+| boone | ok (278 ranks, 0 values, 131d old - STALE, re-run the boone-refresh workflow) |
 | fantasypros | skipped (no key) |
 
 ## Counts
@@ -25,7 +25,7 @@
 - ESPN matched / added: 650 / 1
 - FFC matched / added: 193 / 0
 - Backfilled from the Sleeper players DB: 40 (0 team corrections)
-- Players marked OUT: 135
+- Players marked OUT: 138
 - Carrying a superflex (2QB) ADP: 346 (of which QB: 46)
 - FantasyPros headlines parsed: 0
 - Pool before cutoff: 997 → kept 667
@@ -47,17 +47,17 @@
 - Sleeper-priced players: 0 (auction keys seen in the feed: none)
 - Mean abs error of the VORP model vs ESPN prices: 6.45
 
-## Marked OUT (excluded from recommendations) (135)
+## Marked OUT (excluded from recommendations) (138)
 
 - A.J. Brown (NE WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Adam Randall (BAL RB): sleeper injury_status=Out
 - Alec Pierce (IND WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Arian Smith (NYJ WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Austin Hooper (ATL TE): sleeper injury_status=Out
-- Barion Brown (NO WR): sleeper injury_status=Out, espn injuryStatus=OUT
+- Barion Brown (NO WR): sleeper injury_status=Out
 - Ben Skowronek (PIT WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Ben VanSumeren (KC RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Bijan Robinson (ATL RB): sleeper injury_status=Out, espn injuryStatus=OUT
+- Bijan Robinson (ATL RB): sleeper injury_status=Out
 - Blake Grupe (LAR K): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Brandon Aiyuk (WAS WR): sleeper injury_status=Out
 - Brashard Smith (KC RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
@@ -66,30 +66,30 @@
 - Bryce Lance (NO WR): sleeper injury_status=Out
 - Bucky Irving (TB RB): sleeper injury_status=Out, espn injuryStatus=OUT
 - CJ Donaldson (NO RB): sleeper injury_status=IR
-- Carlos Washington Jr. (MIA RB): sleeper injury_status=Out
-- Carnell Tate (TEN WR): sleeper injury_status=Out, espn injuryStatus=OUT
+- Carnell Tate (TEN WR): sleeper injury_status=Out
 - Carson Wentz (MIN QB): sleeper injury_status=Out
 - Case Keenum (CHI QB): sleeper injury_status=Out
-- Chase Brown (CIN RB): sleeper injury_status=Out, espn injuryStatus=OUT
+- Chase Brown (CIN RB): sleeper injury_status=Out
 - Chimere Dike (TEN WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Christian Kirk (SF WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Colbie Young (CIN WR): sleeper injury_status=Out, espn injuryStatus=OUT
+- Colbie Young (CIN WR): sleeper injury_status=Out
 - Cole Kmet (CHI TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Dalevon Campbell (LAC WR): espn injuryStatus=INJURY_RESERVE
-- Darius Cooper (PHI WR): sleeper injury_status=Out, espn injuryStatus=OUT
-- Darnell Mooney (NYG WR): sleeper injury_status=Out, espn injuryStatus=OUT
-- Darren Waller (CAR TE): sleeper injury_status=Out, espn injuryStatus=OUT
+- Darius Cooper (PHI WR): sleeper injury_status=Out
+- Darnell Mooney (NYG WR): sleeper injury_status=Out
+- Darren Waller (CAR TE): sleeper injury_status=Out
 - Davante Adams (LAR WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - David Montgomery (HOU RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Davis Allen (LAR TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - De'Von Achane (MIA RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - De'Zhaun Stribling (SF WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Dean Connors (LAR RB): sleeper injury_status=IR
-- Deebo Samuel Sr. (SF WR): sleeper injury_status=Out, espn injuryStatus=OUT
+- Deebo Samuel Sr. (SF WR): sleeper injury_status=Out
 - Demond Claiborne (MIN RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Deshaun Watson (CLE QB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Devontez Walker (BAL WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- …and 95 more
+- Dominic Zvada (NYG K): sleeper injury_status=Out
+- …and 98 more
 
 ## Teamless season-enders dropped (retired-player DB residue) (5)
 
@@ -158,39 +158,49 @@
 - T. Etienne (rank 279)
 - T. Ferguson (rank 171)
 
-## Injury disagreements (Sleeper vs ESPN) (31)
+## Injury disagreements (Sleeper vs ESPN) (53)
 
 - Adam Randall (RB): sleeper=Out/Active espn=ACTIVE
 - Austin Hooper (TE): sleeper=Out/Active espn=ACTIVE
+- Barion Brown (WR): sleeper=Out/Active espn=DOUBTFUL
+- Bijan Robinson (RB): sleeper=Out/Active espn=QUESTIONABLE
 - Brandon Aiyuk (WR): sleeper=Out/Active espn=ACTIVE
 - Bryce Lance (WR): sleeper=Out/Active espn=ACTIVE
-- Carlos Washington Jr. (RB): sleeper=Out/Active espn=ACTIVE
+- Carnell Tate (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Carson Wentz (QB): sleeper=Out/Active espn=ACTIVE
 - Case Keenum (QB): sleeper=Out/Active espn=ACTIVE
+- Chase Brown (RB): sleeper=Out/Active espn=ACTIVE
+- Colbie Young (WR): sleeper=Out/Active espn=ACTIVE
 - Dalevon Campbell (WR): sleeper=—/Inactive espn=INJURY_RESERVE
+- Darius Cooper (WR): sleeper=Out/Active espn=QUESTIONABLE
+- Darnell Mooney (WR): sleeper=Out/Active espn=QUESTIONABLE
+- Darren Waller (TE): sleeper=Out/Active espn=QUESTIONABLE
+- Deebo Samuel Sr. (WR): sleeper=Out/Active espn=QUESTIONABLE
+- Dominic Zvada (K): sleeper=Out/Active espn=ACTIVE
 - Dont'e Thornton Jr. (WR): sleeper=Out/Active espn=ACTIVE
+- Drake London (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Geno Smith (QB): sleeper=Out/Active espn=QUESTIONABLE
 - Grant Calcaterra (TE): sleeper=Out/Active espn=ACTIVE
 - Harrison Butker (K): sleeper=Out/Active espn=ACTIVE
 - Ian Thomas (TE): sleeper=Out/Active espn=QUESTIONABLE
 - Isaac Guerendo (RB): sleeper=PUP/Inactive espn=OUT
+- Isaac TeSlaa (WR): sleeper=Out/Active espn=ACTIVE
 - Isaiah Bond (WR): sleeper=Out/Active espn=ACTIVE
+- Isiah Pacheco (RB): sleeper=Out/Active espn=QUESTIONABLE
 - Jelani Woods (TE): sleeper=Out/Active espn=ACTIVE
 - Joe Royer (TE): sleeper=PUP/Active espn=OUT
 - Kaden Wetjen (WR): sleeper=Out/Active espn=ACTIVE
 - Kaleb Johnson (RB): sleeper=Out/Active espn=ACTIVE
 - Kyle Monangai (RB): sleeper=Out/Active espn=DOUBTFUL
 - LaJohntay Wester (WR): sleeper=Out/Active espn=ACTIVE
-- Luke Schoonmaker (TE): sleeper=Out/Active espn=QUESTIONABLE
+- LeQuint Allen Jr. (RB): sleeper=Out/Active espn=QUESTIONABLE
+- Marlin Klein (TE): sleeper=Out/Active espn=QUESTIONABLE
+- Michael Mayer (TE): sleeper=Out/Active espn=QUESTIONABLE
+- Mike Evans (WR): sleeper=Out/Active espn=QUESTIONABLE
 - Mike Washington Jr. (RB): sleeper=Out/Active espn=QUESTIONABLE
 - Nick Mullens (QB): sleeper=Out/Active espn=ACTIVE
-- Rashod Bateman (WR): sleeper=NA/Active espn=OUT
-- Skyler Bell (WR): sleeper=Out/Active espn=ACTIVE
-- Stone Smartt (TE): sleeper=Out/Active espn=ACTIVE
-- Taylen Green (QB): sleeper=Out/Active espn=ACTIVE
-- Tim Patrick (WR): sleeper=Out/Active espn=ACTIVE
-- Tip Reiman (TE): sleeper=PUP/Active espn=OUT
-- Ty Simpson (QB): sleeper=Out/Active espn=ACTIVE
+- Pat Freiermuth (TE): sleeper=Out/Active espn=QUESTIONABLE
+- …and 13 more
 
 ## Team disagreements (1)
 
