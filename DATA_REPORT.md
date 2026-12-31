@@ -1,6 +1,6 @@
 # Data build report
 
-- Built: 2026-12-30T17:01:16+00:00
+- Built: 2026-12-31T17:14:24+00:00
 - Season: 2026
 - Players in bundle: **667**
 - News lines: 25
@@ -14,7 +14,7 @@
 | ffc_adp | ok |
 | espn_kona | ok |
 | espn_byes | ok |
-| boone | ok (278 ranks, 0 values, 132d old - STALE, re-run the boone-refresh workflow) |
+| boone | ok (278 ranks, 0 values, 133d old - STALE, re-run the boone-refresh workflow) |
 | fantasypros | skipped (no key) |
 
 ## Counts
@@ -25,7 +25,7 @@
 - ESPN matched / added: 650 / 1
 - FFC matched / added: 193 / 0
 - Backfilled from the Sleeper players DB: 40 (0 team corrections)
-- Players marked OUT: 95
+- Players marked OUT: 96
 - Carrying a superflex (2QB) ADP: 346 (of which QB: 46)
 - FantasyPros headlines parsed: 0
 - Pool before cutoff: 997 → kept 667
@@ -47,7 +47,7 @@
 - Sleeper-priced players: 0 (auction keys seen in the feed: none)
 - Mean abs error of the VORP model vs ESPN prices: 6.45
 
-## Marked OUT (excluded from recommendations) (95)
+## Marked OUT (excluded from recommendations) (96)
 
 - A.J. Brown (NE WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Alec Pierce (IND WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
@@ -55,6 +55,7 @@
 - Ben Skowronek (PIT WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Ben VanSumeren (KC RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Blake Grupe (LAR K): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
+- Brandon Aiyuk (WAS WR): sleeper injury_status=Out
 - Brashard Smith (KC RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Brenen Thompson (LAC WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - British Brooks (HOU RB): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
@@ -88,8 +89,7 @@
 - Jake Bobo (SEA WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Jake Ferguson (DAL TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
 - Jake Tonges (SF TE): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- Jalen Brooks (ARI WR): sleeper injury_status=IR, espn injuryStatus=INJURY_RESERVE
-- …and 55 more
+- …and 56 more
 
 ## Teamless season-enders dropped (retired-player DB residue) (5)
 
@@ -158,8 +158,9 @@
 - T. Etienne (rank 279)
 - T. Ferguson (rank 171)
 
-## Injury disagreements (Sleeper vs ESPN) (7)
+## Injury disagreements (Sleeper vs ESPN) (8)
 
+- Brandon Aiyuk (WR): sleeper=Out/Active espn=ACTIVE
 - Dalevon Campbell (WR): sleeper=—/Inactive espn=INJURY_RESERVE
 - Isaac Guerendo (RB): sleeper=PUP/Inactive espn=OUT
 - Joe Royer (TE): sleeper=PUP/Active espn=OUT
